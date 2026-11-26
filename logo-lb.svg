@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="lb-title">
+  <title id="lb-title">LB — sviluppo e tecnologia</title>
+  <defs>
+    <linearGradient id="lb-two-tone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#caff3d"/>
+      <stop offset="1" stop-color="#28e8ff"/>
+    </linearGradient>
+    <linearGradient id="lb-two-tone-reverse" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#28e8ff"/>
+      <stop offset="1" stop-color="#caff3d"/>
+    </linearGradient>
+  </defs>
+  <g id="lb-pins">
+    <path fill="#caff3d" d="M58 10h16v22H58z M134 10h16v22h-16z M96 224h16v22H96z M172 224h16v22h-16z M10 58h22v16H10z M10 134h22v16H10z M224 96h22v16h-22z M224 172h22v16h-22z"/>
+    <path fill="#28e8ff" d="M96 10h16v22H96z M172 10h16v22h-16z M58 224h16v22H58z M134 224h16v22h-16z M10 96h22v16H10z M10 172h22v16H10z M224 58h22v16h-22z M224 134h22v16h-22z"/>
+  </g>
+  <path d="M44 30H212L226 44V212L212 226H44L30 212V44Z" fill="#05080b" stroke="url(#lb-two-tone)" stroke-width="4" stroke-linejoin="miter"/>
+  <path d="M60 52H196L204 60V196L196 204H60L52 196V60Z" fill="none" stroke="url(#lb-two-tone-reverse)" stroke-width="3" stroke-linejoin="miter" opacity=".65"/>
+  <g fill="none" stroke="url(#lb-two-tone)" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" opacity=".75">
+    <path d="M52 76H40V44"/>
+    <path d="M204 76H216V44"/>
+    <path d="M204 180H216V212"/>
+  </g>
+  <g fill="#caff3d">
+    <circle cx="40" cy="44" r="4"/>
+    <circle cx="216" cy="212" r="4"/>
+  </g>
+  <circle cx="216" cy="44" r="4" fill="#28e8ff"/>
+  <g fill="none" stroke="url(#lb-two-tone)" stroke-width="18" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M74 80V176H120"/>
+    <path d="M136 80V176"/>
+    <path d="M136 80H160L176 92V108L160 120H136"/>
+    <path d="M136 120H166L182 132V152L166 166H136"/>
+  </g>
+</svg>
